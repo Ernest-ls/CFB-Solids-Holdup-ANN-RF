@@ -20,7 +20,9 @@ This project establishes artificial neural network (ANN) and random forest (RF) 
 
 ## Dataset
 
-`Data Set/CFB Data.csv` contains 864 calibrated, time-averaged local solids holdup measurements before normalization, covering five particle systems and 16 particle-system–operating-condition combinations. The data were obtained from Xu, J. (2010), *Hydrodynamics Studies on Macro- and Micro-Flow Structure with Effects of Particle Properties in a Circulating Fluidized Bed*, Ph.D. dissertation, The University of Western Ontario, Canada.
+The experimental data used in this study were obtained from the work of Xu, covering five particle systems and 16 particle-system–operating-condition combinations. As the experimental data were not independently collected by the authors of this study, readers wishing to obtain the data are advised to refer to the following original publication or contact its author directly.
+
+Xu, J. *Hydrodynamics Studies on Macro- and Micro-Flow Structure with Effects of Particle Properties in a Circulating Fluidized Bed*. Library and Archives Canada = Bibliothèque et Archives Canada, Ottawa, 2012.
 
 ## Repository Structure
 
@@ -33,8 +35,6 @@ RF/
 ├── DNE/
 ├── PPE/
 └── OHE/
-Data Set/
-└── CFB Data.csv
 README.md
 ```
 
